@@ -441,14 +441,27 @@
     };
     setTiles();
     matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { setTiles(); recolorMarkers(); });
+    const coarse = matchMedia('(pointer: coarse)').matches;
     for (const c of CAMS) {
       const m = L.circleMarker([c.lat, c.lon],
-        { radius: c.type === 'link' ? 3.5 : 5, weight: 1.2, color: '#ffffff', fillColor: regionColor(c.region), fillOpacity: 0.95 })
+        { radius: (c.type === 'link' ? 3.5 : 5) + (coarse ? 1.5 : 0), weight: 1.2, color: '#ffffff', fillColor: regionColor(c.region), fillOpacity: 0.95 })
         .bindTooltip(c.name, { direction: 'top', offset: [0, -4] })
-        .on('click', () => (viewable(c) ? openViewer(c) : window.open(c.page, '_blank', 'noopener')))
         .addTo(map);
       markers.set(c.id, m);
     }
+    // One tap handler for the whole map: open the camera nearest the tap, so a finger
+    // doesn't have to land exactly on a small dot. Cameras hidden by the filters are skipped.
+    map.on('click', e => {
+      const reach = coarse ? 30 : 14;
+      let best = null, bestD = reach;
+      for (const c of filtered()) {
+        if (c.lat == null || c.lon == null) continue;
+        const d = map.latLngToContainerPoint([c.lat, c.lon]).distanceTo(e.containerPoint);
+        if (d < bestD) { best = c; bestD = d; }
+      }
+      if (!best) return;
+      if (viewable(best)) openViewer(best); else window.open(best.page, '_blank', 'noopener');
+    });
   }
   function recolorMarkers() {
     for (const c of CAMS) markers.get(c.id)?.setStyle({ fillColor: regionColor(c.region) });
