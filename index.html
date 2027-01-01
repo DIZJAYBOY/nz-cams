@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>New Zealand Sky Cams</title>
+<meta name="description" content="Public cameras the length of New Zealand on one page, so you can see the actual weather from Northland to Southland.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <h1>New Zealand Sky Cams</h1>
+      <p class="sub">Public cameras, Northland to Southland · <span id="cam-count">–</span></p>
+    </div>
+    <div class="clock" aria-live="off">
+      <span class="clock-time" id="clock-time">--:--</span>
+      <span class="clock-sun" id="clock-sun">NZ time</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="overview" aria-label="Country overview">
+    <div class="map-wrap">
+      <div id="map" role="application" aria-label="Map of camera locations"></div>
+      <p class="map-hint">Tap a dot to open that camera. Pick a region below to zoom the map to it.</p>
+    </div>
+    <div class="sky">
+      <div class="sky-row" id="conditions" aria-label="Current conditions by region"></div>
+      <div class="sky-imgs">
+        <figure class="sky-fig">
+          <button class="sky-btn" data-sky="sat" aria-label="Open satellite loop">
+            <img id="sat-img" alt="Latest Himawari-9 satellite image of New Zealand" referrerpolicy="no-referrer">
+          </button>
+          <figcaption id="sat-cap">Satellite · Himawari-9</figcaption>
+        </figure>
+        <figure class="sky-fig">
+          <button class="sky-btn" data-sky="radar" aria-label="Open rain radar loop">
+            <div id="radar-mini" class="mini-map" aria-hidden="true"></div>
+          </button>
+          <figcaption id="radar-cap">Rain radar</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="Filters">
+    <div class="chip-row" id="region-chips" role="group" aria-label="Region"></div>
+    <div class="chip-row" id="kind-chips" role="group" aria-label="Camera type"></div>
+    <div class="control-row">
+      <label class="search">
+        <span class="sr">Search cameras</span>
+        <input id="search" type="search" placeholder="Search: Harbour Bridge, Ruapehu, SH1…" autocomplete="off">
+      </label>
+      <label class="select">
+        <span>Refresh</span>
+        <select id="refresh">
+          <option value="30">30 s</option>
+          <option value="60" selected>1 min</option>
+          <option value="120">2 min</option>
+          <option value="300">5 min</option>
+          <option value="0">Off</option>
+        </select>
+      </label>
+      <div class="seg" role="group" aria-label="Tile size">
+        <button type="button" data-size="s" aria-pressed="false">S</button>
+        <button type="button" data-size="m" aria-pressed="true">M</button>
+        <button type="button" data-size="l" aria-pressed="false">L</button>
+      </div>
+      <button type="button" class="btn" id="refresh-now">Refresh now</button>
+    </div>
+  </section>
+
+  <div id="regions"></div>
+
+  <footer class="foot">
+<p>Images load straight from each camera's own public source: <a href="https://www.journeys.nzta.govt.nz/traffic-cameras" target="_blank" rel="noopener">NZTA Waka Kotahi</a> highway cameras, <a href="https://www.geonet.org.nz/volcano/cameras" target="_blank" rel="noopener">GeoNet</a> volcano cameras, and the ski field, council, port, surf, YouTube and community cams named on each tile. Nothing is stored here. The conditions cards are <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> weather-model estimates for each region's main town, not station readings. Satellite images are Himawari-9 from the Japan Meteorological Agency; rain radar is from RainViewer.</p>
+  </footer>
+</main>
+
+<dialog id="viewer" aria-label="Camera viewer">
+  <div class="viewer-inner">
+    <div class="viewer-bar">
+      <div class="viewer-title">
+        <span class="dot" id="v-dot"></span>
+        <div>
+          <h2 id="v-name">Camera</h2>
+          <p id="v-meta" class="mono"></p>
+        </div>
+      </div>
+      <div class="viewer-actions">
+        <button type="button" class="text-btn" id="v-video" hidden>▶ Live video</button>
+        <button type="button" class="icon-btn" id="v-star" aria-label="Star this camera" aria-pressed="false">☆</button>
+        <button type="button" class="icon-btn" id="v-prev" aria-label="Previous camera">←</button>
+        <button type="button" class="icon-btn" id="v-next" aria-label="Next camera">→</button>
+        <button type="button" class="icon-btn" id="v-close" aria-label="Close viewer">✕</button>
+      </div>
+    </div>
+    <div class="viewer-stage" id="v-stage"></div>
+    <div class="viewer-foot">
+      <span id="v-age" class="mono"></span>
+      <span class="viewer-links">
+        <a id="v-source" target="_blank" rel="noopener">Source ↗</a>
+        <a id="v-maps" target="_blank" rel="noopener">Map ↗</a>
+      </span>
+    </div>
+  </div>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="data/cams.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

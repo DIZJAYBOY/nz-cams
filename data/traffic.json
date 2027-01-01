@@ -1,0 +1,5072 @@
+[
+ {
+  "id": "nzta-10",
+  "name": "SH1 Greville Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.735,
+  "lon": 174.717,
+  "img": "https://www.trafficnz.info/camera/10.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy from Greville Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-20",
+  "name": "SH1 Tristram Ave",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.77176,
+  "lon": 174.74279,
+  "img": "https://www.trafficnz.info/camera/20.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy from Tristram Ave",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-30",
+  "name": "SH1 Northcote Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.789,
+  "lon": 174.753,
+  "img": "https://www.trafficnz.info/camera/30.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Nthn Mwy from Northcote Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-40",
+  "name": "SH1 Esmonde Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.799,
+  "lon": 174.762,
+  "img": "https://www.trafficnz.info/camera/40.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy from Esmonde Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-50",
+  "name": "SH1 Onewa Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.812,
+  "lon": 174.754,
+  "img": "https://www.trafficnz.info/camera/50.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy from Onewa Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-60",
+  "name": "SH1/SH16 Central Mwy Junction",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.86,
+  "lon": 174.757,
+  "img": "https://www.trafficnz.info/camera/60.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy at Nth Wstn Mwy link",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-70",
+  "name": "SH18 Squadron Dr",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.791,
+  "lon": 174.655,
+  "img": "https://www.trafficnz.info/camera/70.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Upper Hbr Mwy from Squadron Dr",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-80",
+  "name": "SH1 Greenlane Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.889,
+  "lon": 174.796,
+  "img": "https://www.trafficnz.info/camera/80.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy from Greenlane Interchange",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-90",
+  "name": "SH1 South Eastern Hwy",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.915,
+  "lon": 174.826,
+  "img": "https://www.trafficnz.info/camera/90.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy towards South Eastern Hwy",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-100",
+  "name": "SH1 Redoubt Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.992,
+  "lon": 174.888,
+  "img": "https://www.trafficnz.info/camera/100.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy from Redoubt Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-110",
+  "name": "SH1 Bairds Rd Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.957,
+  "lon": 174.861,
+  "img": "https://www.trafficnz.info/camera/110.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy from Bairds Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-120",
+  "name": "SH1 Alfriston Rd Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.021,
+  "lon": 174.91,
+  "img": "https://www.trafficnz.info/camera/120.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy towards Alfriston Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-121",
+  "name": "SH1 Takanini",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.02885,
+  "lon": 174.91026,
+  "img": "https://www.trafficnz.info/camera/121.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy towards Takanini",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-122",
+  "name": "SH1 Walter Strevens Dr Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.0444,
+  "lon": 174.91305,
+  "img": "https://www.trafficnz.info/camera/122.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy from Walter Strevens Dr",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-123",
+  "name": "SH1 Pahurehure Inlet",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.05403,
+  "lon": 174.91907,
+  "img": "https://www.trafficnz.info/camera/123.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy from Pahurehure Inlet",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-124",
+  "name": "SH1 Papakura",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.06158,
+  "lon": 174.92447,
+  "img": "https://www.trafficnz.info/camera/124.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy towards Papakura",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-125",
+  "name": "SH1 Park Estate Rd Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.085,
+  "lon": 174.936,
+  "img": "https://www.trafficnz.info/camera/125.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy from Park Estate Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-126",
+  "name": "SH1 Slippery Creek",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.094,
+  "lon": 174.944,
+  "img": "https://www.trafficnz.info/camera/126.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy towards Drury Interchange",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-130",
+  "name": "SH16 Bond St Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.869,
+  "lon": 174.746,
+  "img": "https://www.trafficnz.info/camera/130.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Nth Wstn Mwy from Bond St",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-140",
+  "name": "SH16/20 Interchange East",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.872,
+  "lon": 174.706,
+  "img": "https://www.trafficnz.info/camera/140.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Nth Wstn Mwy from Gt North Rd",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-150",
+  "name": "SH16 Te Atatu Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.858,
+  "lon": 174.653,
+  "img": "https://www.trafficnz.info/camera/150.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nth Wstn Mwy from Te Atatu Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-160",
+  "name": "SH16 Lincoln Rd South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.849,
+  "lon": 174.632,
+  "img": "https://www.trafficnz.info/camera/160.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nth Wstn Mwy from Lincoln Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-170",
+  "name": "SH16 Lincoln Rd North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.847,
+  "lon": 174.63,
+  "img": "https://www.trafficnz.info/camera/170.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Nth Wstn Mwy from Lincoln Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-171",
+  "name": "SH18 Tauhinu Rd Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.782,
+  "lon": 174.678,
+  "img": "https://www.trafficnz.info/camera/171.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Upper Hbr Mwy from Tauhinu Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-172",
+  "name": "SH18 Albany Hwy",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.757,
+  "lon": 174.703,
+  "img": "https://www.trafficnz.info/camera/172.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Upper Hbr Mwy from Albany Hwy",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-173",
+  "name": "SH18 Greenhithe West",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.778,
+  "lon": 174.681,
+  "img": "https://www.trafficnz.info/camera/173.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Upper Hbr Mwy towards Tauhinu Rd Overbridge",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-174",
+  "name": "SH18 Paul Matthews Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.753,
+  "lon": 174.714,
+  "img": "https://www.trafficnz.info/camera/174.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Upper Hbr Mwy towards Paul Matthews Rd",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-175",
+  "name": "SH18 Greenhithe Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.771,
+  "lon": 174.686,
+  "img": "https://www.trafficnz.info/camera/175.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Upper Hbr Mwy from Greenhithe Rd",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-176",
+  "name": "SH18 Schnapper Rock",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.765,
+  "lon": 174.691,
+  "img": "https://www.trafficnz.info/camera/176.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Upper Hbr Mwy from Schnapper Rock",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-177",
+  "name": "SH18 Upper Harbour Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.786,
+  "lon": 174.662,
+  "img": "https://www.trafficnz.info/camera/177.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Upper Hbr Mwy towards Upper Hbr Bridge",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-178",
+  "name": "SH18 Cuthill",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.763,
+  "lon": 174.7,
+  "img": "https://www.trafficnz.info/camera/178.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Upper Hbr Mwy from Cuthill",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-190",
+  "name": "SH20 Queenstown Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.92143,
+  "lon": 174.76731,
+  "img": "https://www.trafficnz.info/camera/190.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Queenstown Rd from Sth Wstn Mwy",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-191",
+  "name": "SH20 Hillsborough Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.917,
+  "lon": 174.759,
+  "img": "https://www.trafficnz.info/camera/191.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sth Wstn Mwy from Hillsborough Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-192",
+  "name": "SH20 Hayr Rd Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.914,
+  "lon": 174.75,
+  "img": "https://www.trafficnz.info/camera/192.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sth Wstn Mwy towards Hayr Rd Overbridge",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-193",
+  "name": "SH20 Dominion Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.911,
+  "lon": 174.74,
+  "img": "https://www.trafficnz.info/camera/193.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sth Wstn Mwy from Dominion Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-194",
+  "name": "SH20 Maioro St",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.90413,
+  "lon": 174.72312,
+  "img": "https://www.trafficnz.info/camera/194.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sth Wstn Mwy from Maioro St",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-201",
+  "name": "SH20 Gloucester Park Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.928,
+  "lon": 174.782,
+  "img": "https://www.trafficnz.info/camera/201.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy from Gloucester Park Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-202",
+  "name": "SH20 Onehunga Wharf",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.931,
+  "lon": 174.786,
+  "img": "https://www.trafficnz.info/camera/202.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy from Onehunga Wharf",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-203",
+  "name": "SH20 Rimu Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.941,
+  "lon": 174.79,
+  "img": "https://www.trafficnz.info/camera/203.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy from Rimu Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-204",
+  "name": "SH20 Hastie Ave Footbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.945,
+  "lon": 174.793,
+  "img": "https://www.trafficnz.info/camera/204.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy from Hastie Ave Footbridge",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-205",
+  "name": "SH20 Coronation Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.953,
+  "lon": 174.792,
+  "img": "https://www.trafficnz.info/camera/205.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "Ramps for Sth Wstn Mwy at Coronation Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-206",
+  "name": "SH20 Puhinui Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.993,
+  "lon": 174.843,
+  "img": "https://www.trafficnz.info/camera/206.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sth Wstn Mwy & SH20B airport offramp",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-207",
+  "name": "SH20 Cavendish Dr",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.998,
+  "lon": 174.852,
+  "img": "https://www.trafficnz.info/camera/207.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sth Wstn Mwy from Cavendish Dr",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-208",
+  "name": "SH20 Plunket Ave Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.998,
+  "lon": 174.865,
+  "img": "https://www.trafficnz.info/camera/208.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy towards Roscommon Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-209",
+  "name": "SH20 Lambie Dr",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.996,
+  "lon": 174.874,
+  "img": "https://www.trafficnz.info/camera/209.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sth Wstn Mwy from Lambie Dr",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-210",
+  "name": "SH20 Barrowcliffe Pl Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.996,
+  "lon": 174.881,
+  "img": "https://www.trafficnz.info/camera/210.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy towards Wiri Station Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-211",
+  "name": "SH20 Gt South Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.996,
+  "lon": 174.886,
+  "img": "https://www.trafficnz.info/camera/211.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy from Gt South Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-212",
+  "name": "SH1/SH20 Interchange South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.997,
+  "lon": 174.891,
+  "img": "https://www.trafficnz.info/camera/212.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy at Sth Wstn Mwy link",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-214",
+  "name": "SH1/SH20 Interchange North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.0,
+  "lon": 174.892,
+  "img": "https://www.trafficnz.info/camera/214.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy at Sth Wstn Mwy link",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-221",
+  "name": "SH18 Trig Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.808,
+  "lon": 174.621,
+  "img": "https://www.trafficnz.info/camera/221.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Upper Hbr Mwy from Trig Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-222",
+  "name": "SH18 Waiahora Creek",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.805,
+  "lon": 174.628,
+  "img": "https://www.trafficnz.info/camera/222.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Upper Hbr Mwy towards Trig Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-223",
+  "name": "SH18 Brigham Creek Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.8,
+  "lon": 174.638,
+  "img": "https://www.trafficnz.info/camera/223.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Brigham Creek Rd towards Whenuapai",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-224",
+  "name": "SH18 Hobsonville",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.796,
+  "lon": 174.645,
+  "img": "https://www.trafficnz.info/camera/224.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Upper Hbr Mwy towards Brigham Creek Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-225",
+  "name": "SH1 Market Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.878,
+  "lon": 174.782,
+  "img": "https://www.trafficnz.info/camera/225.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sthn Mwy towards Market Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-226",
+  "name": "SH1 Johnsonville",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.22795,
+  "lon": 174.80812,
+  "img": "https://www.trafficnz.info/camera/226.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 from Johnsonville Off-ramp",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-227",
+  "name": "SH1 Newlands",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.23188,
+  "lon": 174.80955,
+  "img": "https://www.trafficnz.info/camera/227.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 from Newlands Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-228",
+  "name": "SH1 Ngauranga Gorge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.241,
+  "lon": 174.809,
+  "img": "https://www.trafficnz.info/camera/228.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 in the Ngauranga Gorge",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-230",
+  "name": "SH1 Tinakori Rd On-ramp",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.27629,
+  "lon": 174.77306,
+  "img": "https://www.trafficnz.info/camera/230.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Urban Mwy from Tinakori Rd On-ramp",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-232",
+  "name": "SH2 Petone",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.224,
+  "lon": 174.86,
+  "img": "https://www.trafficnz.info/camera/232.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH2 from Petone Off-ramp",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-233",
+  "name": "SH1 Otaki",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.76246,
+  "lon": 175.1555,
+  "img": "https://www.trafficnz.info/camera/233.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 at Otaki",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-234",
+  "name": "SH1 Waiouru",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -39.488,
+  "lon": 175.67,
+  "img": "https://www.trafficnz.info/camera/234.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 towards Waiouru",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-235",
+  "name": "SH1 Cobham Dr Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.80076,
+  "lon": 175.31901,
+  "img": "https://www.trafficnz.info/camera/235.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 Cambridge Rd",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-236",
+  "name": "SH1/SH26 Hillcrest Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.8012,
+  "lon": 175.32298,
+  "img": "https://www.trafficnz.info/camera/236.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 Cambridge Rd",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-237",
+  "name": "SH1/SH26 Hillcrest Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.80093,
+  "lon": 175.32277,
+  "img": "https://www.trafficnz.info/camera/237.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH26 Morrinsville Rd",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-238",
+  "name": "SH1/SH26 Hillcrest Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.801,
+  "lon": 175.32245,
+  "img": "https://www.trafficnz.info/camera/238.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along SH1 Cambridge Rd",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-239",
+  "name": "SH1 Cobham Dr Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.80097,
+  "lon": 175.31898,
+  "img": "https://www.trafficnz.info/camera/239.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along SH1 Cobham Dr",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-240",
+  "name": "SH1 Cobham Dr Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.80083,
+  "lon": 175.31933,
+  "img": "https://www.trafficnz.info/camera/240.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH1 Cambridge Rd",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-241",
+  "name": "SH1/SH3 Ohaupo Rd Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.808,
+  "lon": 175.28024,
+  "img": "https://www.trafficnz.info/camera/241.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Ohaupo Rd",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-242",
+  "name": "SH1/SH3 Ohaupo Rd Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.80822,
+  "lon": 175.28001,
+  "img": "https://www.trafficnz.info/camera/242.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH1 Lorne St",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-243",
+  "name": "SH1/SH3 Ohaupo Rd Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.80829,
+  "lon": 175.28035,
+  "img": "https://www.trafficnz.info/camera/243.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH3 Ohaupo Rd",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-244",
+  "name": "SH1/SH3 Ohaupo Rd Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.80811,
+  "lon": 175.28051,
+  "img": "https://www.trafficnz.info/camera/244.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along SH1 Kahikatea Dr",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-245",
+  "name": "SH1/SH23 Massey St Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.78892,
+  "lon": 175.25958,
+  "img": "https://www.trafficnz.info/camera/245.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 Lincoln St",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-246",
+  "name": "SH1/SH23 Massey St Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.789,
+  "lon": 175.259,
+  "img": "https://www.trafficnz.info/camera/246.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along SH23 Massey St",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-247",
+  "name": "SH1/SH23 Massey St Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.78928,
+  "lon": 175.25975,
+  "img": "https://www.trafficnz.info/camera/247.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 Greenwood St",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-248",
+  "name": "SH1/SH23 Massey St Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.78894,
+  "lon": 175.26001,
+  "img": "https://www.trafficnz.info/camera/248.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East over Hall St Overbridge",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-249",
+  "name": "Te Rapa Rd/Wairere Dr Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.74976,
+  "lon": 175.23679,
+  "img": "https://www.trafficnz.info/camera/249.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Te Rapa Rd",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-250",
+  "name": "Te Rapa Rd/Wairere Dr Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.75018,
+  "lon": 175.23656,
+  "img": "https://www.trafficnz.info/camera/250.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Wairere Dr",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-251",
+  "name": "Te Rapa Rd/Wairere Dr Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.75021,
+  "lon": 175.23721,
+  "img": "https://www.trafficnz.info/camera/251.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Te Rapa Rd",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-252",
+  "name": "Te Rapa Rd/Wairere Dr Intersection",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.74988,
+  "lon": 175.23723,
+  "img": "https://www.trafficnz.info/camera/252.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Wairere Dr",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-253",
+  "name": "SH1 Dunedin",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.888,
+  "lon": 170.5,
+  "img": "https://www.trafficnz.info/camera/253.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 Andersons Bay Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-254",
+  "name": "SH1 Caversham Mwy",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.88869,
+  "lon": 170.49952,
+  "img": "https://www.trafficnz.info/camera/254.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Caversham Mwy from Andersons Bay Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-255",
+  "name": "SH1 Dunedin Southern Mwy",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.89658,
+  "lon": 170.46261,
+  "img": "https://www.trafficnz.info/camera/255.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Dunedin Sthn Mwy from Mornington Rd",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-256",
+  "name": "SH74 Pages Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.51132,
+  "lon": 172.71618,
+  "img": "https://www.trafficnz.info/camera/256.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along ANZAC Dr from Pages Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-258",
+  "name": "SH73 Blenheim Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.53931,
+  "lon": 172.56838,
+  "img": "https://www.trafficnz.info/camera/258.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Curletts Rd from Blenheim Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-259",
+  "name": "SH76 Colombo St",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.5475,
+  "lon": 172.63666,
+  "img": "https://www.trafficnz.info/camera/259.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Brougham St from Colombo St",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-260",
+  "name": "SH1 Main South Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54336,
+  "lon": 172.52569,
+  "img": "https://www.trafficnz.info/camera/260.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Main South Rd from Carmen Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-261",
+  "name": "SH73 Yaldhurst Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.53074,
+  "lon": 172.56812,
+  "img": "https://www.trafficnz.info/camera/261.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Yaldhurst Rd from Curletts Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-263",
+  "name": "SH74 Queen Elizabeth II Dr",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.48457,
+  "lon": 172.61631,
+  "img": "https://www.trafficnz.info/camera/263.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Main North Rd from Queen Elizabeth II Dr",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-265",
+  "name": "SH1 Belfast North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.451,
+  "lon": 172.629,
+  "img": "https://www.trafficnz.info/camera/265.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Main North Rd from Johns Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-266",
+  "name": "SH1 Belfast West",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.45112,
+  "lon": 172.62807,
+  "img": "https://www.trafficnz.info/camera/266.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Johns Rd from Main North Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-267",
+  "name": "SH74 Linwood Ave",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54642,
+  "lon": 172.69554,
+  "img": "https://www.trafficnz.info/camera/267.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Dyers Rd from Linwood Ave",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-268",
+  "name": "SH1 Waimakariri Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.415,
+  "lon": 172.647,
+  "img": "https://www.trafficnz.info/camera/268.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North over Waimakariri Bridge, Nthn Mwy",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-270",
+  "name": "SH16/SH18 Interchange South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.819,
+  "lon": 174.614,
+  "img": "https://www.trafficnz.info/camera/270.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nth Wstn Mwy from Hobsonville Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-271",
+  "name": "SH16/SH18 Interchange North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.813,
+  "lon": 174.612,
+  "img": "https://www.trafficnz.info/camera/271.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Nth Wstn Mwy towards Kumeu",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-272",
+  "name": "SH20B Prices Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.996,
+  "lon": 174.835,
+  "img": "https://www.trafficnz.info/camera/272.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH20B Puhinui Rd towards Sth Wstn Mwy",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-274",
+  "name": "SH20A George Bolt Mem Dr South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.982,
+  "lon": 174.784,
+  "img": "https://www.trafficnz.info/camera/274.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH20A from airport at Montgomerie Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-275",
+  "name": "SH20A George Bolt Mem Dr North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.973,
+  "lon": 174.789,
+  "img": "https://www.trafficnz.info/camera/275.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH20A from airport at Kirkbride Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-277",
+  "name": "SH1 Tawa",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.17768,
+  "lon": 174.82995,
+  "img": "https://www.trafficnz.info/camera/277.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 north of Tawa Interchange",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-278",
+  "name": "SH2 Melling",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.203,
+  "lon": 174.907,
+  "img": "https://www.trafficnz.info/camera/278.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH2 at Melling Interchange",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-279",
+  "name": "SH59 Paekakariki",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.99974,
+  "lon": 174.93967,
+  "img": "https://www.trafficnz.info/camera/279.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH59 at Paekakariki",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-280",
+  "name": "SH59 Plimmerton",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.083,
+  "lon": 174.869,
+  "img": "https://www.trafficnz.info/camera/280.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH59 from Plimmerton Roundabout",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-282",
+  "name": "SH1/SH2 Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.24807,
+  "lon": 174.81358,
+  "img": "https://www.trafficnz.info/camera/282.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Urban Mwy from SH1/SH2 Interchange",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-283",
+  "name": "SH73/SH76 Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54808,
+  "lon": 172.57778,
+  "img": "https://www.trafficnz.info/camera/283.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy at Curletts Rd Interchange",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-286",
+  "name": "SH76 Ensors Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.549,
+  "lon": 172.66,
+  "img": "https://www.trafficnz.info/camera/286.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Ensors Rd from Brougham St",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-287",
+  "name": "Marshland Rd / Lake Terrace Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.495,
+  "lon": 172.661,
+  "img": "https://www.trafficnz.info/camera/287.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Marshland Rd from Lake Tce Rd",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-288",
+  "name": "SH20 Portage Rd South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.98461,
+  "lon": 174.83233,
+  "img": "https://www.trafficnz.info/camera/288.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy towards Portage Rd Overbridge",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-289",
+  "name": "SH20 Portage Rd North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.98,
+  "lon": 174.827,
+  "img": "https://www.trafficnz.info/camera/289.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy towards Massey Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-290",
+  "name": "SH20 Massey Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.973,
+  "lon": 174.817,
+  "img": "https://www.trafficnz.info/camera/290.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy from Massey Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-291",
+  "name": "SH1 Waterloo Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.538,
+  "lon": 172.528,
+  "img": "https://www.trafficnz.info/camera/291.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Carmen Rd from Waterloo Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-292",
+  "name": "SH1 Dickeys Rd North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.438,
+  "lon": 172.636,
+  "img": "https://www.trafficnz.info/camera/292.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Main North Rd from Dickeys Rd",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-293",
+  "name": "SH1 Dickeys Rd South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.438,
+  "lon": 172.638,
+  "img": "https://www.trafficnz.info/camera/293.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Main North Rd from Dickeys Rd",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-294",
+  "name": "SH75 Sparks Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.58553,
+  "lon": 172.57088,
+  "img": "https://www.trafficnz.info/camera/294.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Halswell Rd from Sparks Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-295",
+  "name": "SH76 Antigua St",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54749,
+  "lon": 172.62795,
+  "img": "https://www.trafficnz.info/camera/295.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Brougham St from Antigua St",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-296",
+  "name": "Marshland Rd / Prestons Rd North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.474,
+  "lon": 172.659,
+  "img": "https://www.trafficnz.info/camera/296.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Marshland Rd from Prestons Rd",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-297",
+  "name": "Marshland Rd / Prestons Rd South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.474,
+  "lon": 172.66,
+  "img": "https://www.trafficnz.info/camera/297.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Marshland Rd from Prestons Rd",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-300",
+  "name": "SH76 Garlands Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.55557,
+  "lon": 172.67043,
+  "img": "https://www.trafficnz.info/camera/300.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Brougham St from Garlands Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-301",
+  "name": "SH74A Ferry Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.55159,
+  "lon": 172.68695,
+  "img": "https://www.trafficnz.info/camera/301.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Ferry Rd from Rutherford St",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-302",
+  "name": "SH76 Waltham Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54754,
+  "lon": 172.64656,
+  "img": "https://www.trafficnz.info/camera/302.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Waltham Rd from Brougham St",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-303",
+  "name": "SH76 Selwyn St",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54729,
+  "lon": 172.6217,
+  "img": "https://www.trafficnz.info/camera/303.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Brougham St from Selwyn St",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-304",
+  "name": "SH74 Styx Mill Bridge North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.468,
+  "lon": 172.617,
+  "img": "https://www.trafficnz.info/camera/304.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Main North Rd from Styx Mill Bridge",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-305",
+  "name": "SH74 Styx Mill Bridge South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.46818,
+  "lon": 172.619,
+  "img": "https://www.trafficnz.info/camera/305.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Main North Rd from Styx Mill Bridge",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-306",
+  "name": "SH20/20A Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.964,
+  "lon": 174.8,
+  "img": "https://www.trafficnz.info/camera/306.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy & SH20A airport link",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-307",
+  "name": "SH20A Bader Dr Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.9663,
+  "lon": 174.79606,
+  "img": "https://www.trafficnz.info/camera/307.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH20A towards Sth Wstn Mwy at Bader Dr",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-309",
+  "name": "SH76 Barrington St",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54783,
+  "lon": 172.60996,
+  "img": "https://www.trafficnz.info/camera/309.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Barrington St from Sthn Mwy",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-310",
+  "name": "Rangiora North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.30314,
+  "lon": 172.59657,
+  "img": "https://www.trafficnz.info/camera/310.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Ashley St from High St",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-311",
+  "name": "Rangiora South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.30326,
+  "lon": 172.5967,
+  "img": "https://www.trafficnz.info/camera/311.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Ivory St from High St",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-596",
+  "name": "SH73 Curletts Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.5358,
+  "lon": 172.56781,
+  "img": "https://www.trafficnz.info/camera/596.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Curletts Rd from Vicki St",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-597",
+  "name": "SH1 Rolleston",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.588,
+  "lon": 172.38578,
+  "img": "https://www.trafficnz.info/camera/597.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Main South Rd from Hoskyns Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-598",
+  "name": "SH1 Dairy Flat",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.65835,
+  "lon": 174.66634,
+  "img": "https://www.trafficnz.info/camera/598.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy from Dairy Flat Service Centre",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-599",
+  "name": "Sockburn Roundabout West",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.53933,
+  "lon": 172.55342,
+  "img": "https://www.trafficnz.info/camera/599.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Main South Rd from Sockburn Roundabout",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-600",
+  "name": "Sockburn Roundabout East",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.53932,
+  "lon": 172.55357,
+  "img": "https://www.trafficnz.info/camera/600.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East towards Main South Rd and Blenheim Rd from Sockburn Roundabout",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-601",
+  "name": "Redcliffs",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56206,
+  "lon": 172.73918,
+  "img": "https://www.trafficnz.info/camera/601.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Main Rd from Augusta St",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-602",
+  "name": "Southbrook South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.32443,
+  "lon": 172.59837,
+  "img": "https://www.trafficnz.info/camera/602.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Southbrook Rd from Southbrook Retail Centre",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-603",
+  "name": "SH29 Kaimai Eastern",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.83687,
+  "lon": 175.97791,
+  "img": "https://www.trafficnz.info/camera/603.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along SH29 Kaimai Ranges",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-604",
+  "name": "SH29 Kaimai Western",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.88221,
+  "lon": 175.90529,
+  "img": "https://www.trafficnz.info/camera/604.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH29 Kaimai Ranges",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-605",
+  "name": "SH29 Eastern Summit",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.86601,
+  "lon": 175.94205,
+  "img": "https://www.trafficnz.info/camera/605.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along SH29 Kaimai Ranges (Summit)",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-606",
+  "name": "SH29 Western Summit",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.87864,
+  "lon": 175.92666,
+  "img": "https://www.trafficnz.info/camera/606.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH29 Kaimai Ranges (Summit)",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-608",
+  "name": "SH1 Desert Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -39.2948,
+  "lon": 175.74114,
+  "img": "https://www.trafficnz.info/camera/608.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 Desert Rd at Summit",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-610",
+  "name": "SH1 Bombay",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.19284,
+  "lon": 174.98196,
+  "img": "https://www.trafficnz.info/camera/610.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy from Mill Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-611",
+  "name": "SH1 Nikau Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.21456,
+  "lon": 175.0003,
+  "img": "https://www.trafficnz.info/camera/611.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Waikato Exwy from Nikau Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-612",
+  "name": "SH1/SH2 Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.23021,
+  "lon": 175.01569,
+  "img": "https://www.trafficnz.info/camera/612.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Waikato Exwy from SH2 Interchange",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-613",
+  "name": "SH1 Ramarama",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.1435,
+  "lon": 174.96921,
+  "img": "https://www.trafficnz.info/camera/613.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy from Ararimu Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-614",
+  "name": "SH76 Awatea Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56444,
+  "lon": 172.55373,
+  "img": "https://www.trafficnz.info/camera/614.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Sthn Mwy from Awatea Rd Overbridge",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-617",
+  "name": "Southbrook North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.32437,
+  "lon": 172.59879,
+  "img": "https://www.trafficnz.info/camera/617.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Southbrook Rd from Southbrook Retail Centre",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-618",
+  "name": "Riccarton Rd / Clyde Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.53073,
+  "lon": 172.58646,
+  "img": "https://www.trafficnz.info/camera/618.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Riccarton Rd from Clyde Rd",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-619",
+  "name": "SH20 Bader Dr Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.96767,
+  "lon": 174.8064,
+  "img": "https://www.trafficnz.info/camera/619.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy from Bader Dr Overbridge",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-621",
+  "name": "SH6A Queenstown Sth",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.03103,
+  "lon": 168.66261,
+  "img": "https://www.trafficnz.info/camera/621.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Stanley St from Ballarat St",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-622",
+  "name": "SH6A Queenstown Nth",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.0301,
+  "lon": 168.66154,
+  "img": "https://www.trafficnz.info/camera/622.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Stanley St from Shotover St",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-623",
+  "name": "SH6 Frankton",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.02751,
+  "lon": 168.73404,
+  "img": "https://www.trafficnz.info/camera/623.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH6 over Kawarau River Bridge",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-624",
+  "name": "SH74 Tunnel Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.55417,
+  "lon": 172.69105,
+  "img": "https://www.trafficnz.info/camera/624.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Tunnel Rd from Ferry Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-625",
+  "name": "SH76 Burlington St",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54731,
+  "lon": 172.64277,
+  "img": "https://www.trafficnz.info/camera/625.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Burlington St from Brougham St",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-627",
+  "name": "SH6/SH6A Frankton Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.01584,
+  "lon": 168.73177,
+  "img": "https://www.trafficnz.info/camera/627.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH6 Kawarau Rd from SH6A Frankton Roundabout",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-628",
+  "name": "SH1 Rakaia Bridge North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.73792,
+  "lon": 172.04519,
+  "img": "https://www.trafficnz.info/camera/628.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Rakaia Bridge on SH1",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-629",
+  "name": "SH1 Rakaia Bridge South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.74967,
+  "lon": 172.03069,
+  "img": "https://www.trafficnz.info/camera/629.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Rakaia Bridge on SH1",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-631",
+  "name": "SH1 Rakaia",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.74988,
+  "lon": 172.03104,
+  "img": "https://www.trafficnz.info/camera/631.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 towards Rakaia from Rakaia Bridge",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-637",
+  "name": "SH59 Paremata",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.10563,
+  "lon": 174.86859,
+  "img": "https://www.trafficnz.info/camera/637.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH59 from Paremata Roundabout",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-638",
+  "name": "SH1 Waihohonu Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -39.21769,
+  "lon": 175.73594,
+  "img": "https://www.trafficnz.info/camera/638.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 Desert Road at Waihohonu Bridge",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-639",
+  "name": "SH1 South of Waiouru",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -39.53093,
+  "lon": 175.68276,
+  "img": "https://www.trafficnz.info/camera/639.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 at Peter's Hill",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-641",
+  "name": "SH1/SH7 Waipara Junction",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.06677,
+  "lon": 172.75757,
+  "img": "https://www.trafficnz.info/camera/641.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West towards SH7 at SH1 Waipara Junction",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-643",
+  "name": "SH7/SH65 Springs Junction",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -42.33605,
+  "lon": 172.18318,
+  "img": "https://www.trafficnz.info/camera/643.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along SH7 to SH65 at Springs Junction",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-644",
+  "name": "SH73 Avonhead Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.52755,
+  "lon": 172.55827,
+  "img": "https://www.trafficnz.info/camera/644.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Yaldhurst Rd from Avonhead Rd",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-645",
+  "name": "SH73 Lunns Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54433,
+  "lon": 172.57284,
+  "img": "https://www.trafficnz.info/camera/645.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Curletts Rd from Lunns Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-646",
+  "name": "SH1 Spring Creek",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.45855,
+  "lon": 173.96312,
+  "img": "https://www.trafficnz.info/camera/646.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 towards junction with SH62",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-647",
+  "name": "SH63 St Arnaud",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.80103,
+  "lon": 172.84979,
+  "img": "https://www.trafficnz.info/camera/647.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH63 in St Arnaud",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-648",
+  "name": "SH6 Murchison",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.80011,
+  "lon": 172.32283,
+  "img": "https://www.trafficnz.info/camera/648.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH6 in Murchison",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-650",
+  "name": "SH6 Blenheim",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.50919,
+  "lon": 173.9352,
+  "img": "https://www.trafficnz.info/camera/650.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH6 by Springlands Shopping Centre",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-651",
+  "name": "SH1 Millwater",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.60327,
+  "lon": 174.66174,
+  "img": "https://www.trafficnz.info/camera/651.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy from Wainui Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-653",
+  "name": "SH20 May Rd Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.90943,
+  "lon": 174.73442,
+  "img": "https://www.trafficnz.info/camera/653.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sth Wstn Mwy from May Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-654",
+  "name": "SH16 Carrington Rd Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.87173,
+  "lon": 174.71018,
+  "img": "https://www.trafficnz.info/camera/654.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Nth Wstn Mwy from Carrington Rd",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-655",
+  "name": "SH16/20 Interchange South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.872,
+  "lon": 174.70484,
+  "img": "https://www.trafficnz.info/camera/655.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South from Nth Wstn Mwy to Waterview Tunnel",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-657",
+  "name": "SH1 Picton North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.30122,
+  "lon": 173.99653,
+  "img": "https://www.trafficnz.info/camera/657.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North towards Picton",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-658",
+  "name": "SH1 Blenheim North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.5087,
+  "lon": 173.95909,
+  "img": "https://www.trafficnz.info/camera/658.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 towards Picton at SH6 roundabout",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-661",
+  "name": "SH7 Reefton",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -42.11984,
+  "lon": 171.87125,
+  "img": "https://www.trafficnz.info/camera/661.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along SH7 (Broadway) towards Reefton",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-662",
+  "name": "SH6 Fox Glacier",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.46695,
+  "lon": 170.01726,
+  "img": "https://www.trafficnz.info/camera/662.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH6 into Fox Glacier township",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-663",
+  "name": "SH6 Punakaiki",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -42.11484,
+  "lon": 171.33001,
+  "img": "https://www.trafficnz.info/camera/663.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH6 at Punakaiki Pancake Rocks",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-664",
+  "name": "SH6 Franz Josef",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.38893,
+  "lon": 170.18198,
+  "img": "https://www.trafficnz.info/camera/664.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH6 in Franz Josef township",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-665",
+  "name": "SH73 Arthurs Pass",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -42.937,
+  "lon": 171.56059,
+  "img": "https://www.trafficnz.info/camera/665.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH73 in Arthurs Pass",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-667",
+  "name": "SH20 Owairaka",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.8998,
+  "lon": 174.71363,
+  "img": "https://www.trafficnz.info/camera/667.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sth Wstn Mwy after Waterview Tunnel",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-668",
+  "name": "SH20 Te Whitinga Footbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.90074,
+  "lon": 174.71701,
+  "img": "https://www.trafficnz.info/camera/668.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Sth Wstn Mwy towards Richardson Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-669",
+  "name": "SH20 Waterview",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.87504,
+  "lon": 174.70381,
+  "img": "https://www.trafficnz.info/camera/669.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South from Nth Wstn Mwy to the Waterview Tunnel",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-671",
+  "name": "SH74 Innes Rd Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.49002,
+  "lon": 172.6547,
+  "img": "https://www.trafficnz.info/camera/671.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Queen Elizabeth II Dr from Innes Rd roundabout",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-672",
+  "name": "SH74 New Brighton Rd Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.50004,
+  "lon": 172.70072,
+  "img": "https://www.trafficnz.info/camera/672.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along ANZAC Dr from New Brighton Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-673",
+  "name": "SH74 Travis Rd Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.49316,
+  "lon": 172.70154,
+  "img": "https://www.trafficnz.info/camera/673.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Travis Rd from Frosts Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-674",
+  "name": "SH74 Metro Pl",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.5353,
+  "lon": 172.70606,
+  "img": "https://www.trafficnz.info/camera/674.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Dyers Rd from Metro Pl",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-675",
+  "name": "SH74A Rutherford St",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.5567,
+  "lon": 172.68193,
+  "img": "https://www.trafficnz.info/camera/675.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Garlands Rd from Rutherford St",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-676",
+  "name": "SH74 Bridge St Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.5253,
+  "lon": 172.72037,
+  "img": "https://www.trafficnz.info/camera/676.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Dyers Rd from Bridge St roundabout",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-678",
+  "name": "SH75 Nicholls Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.5793,
+  "lon": 172.56666,
+  "img": "https://www.trafficnz.info/camera/678.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Halswell Rd from Nicholls Rd",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-679",
+  "name": "SH76 Wrights Rd East",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54711,
+  "lon": 172.5978,
+  "img": "https://www.trafficnz.info/camera/679.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy from Wrights Rd",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-680",
+  "name": "SH76 Wrights Rd West",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54711,
+  "lon": 172.5978,
+  "img": "https://www.trafficnz.info/camera/680.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Sthn Mwy from Wrights Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-681",
+  "name": "Lincoln Rd / Nairn St South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54802,
+  "lon": 172.60404,
+  "img": "https://www.trafficnz.info/camera/681.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Lincoln Rd from Nairn St",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-682",
+  "name": "Lincoln Rd / Nairn St North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54802,
+  "lon": 172.60404,
+  "img": "https://www.trafficnz.info/camera/682.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Lincoln Rd from Nairn St",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-683",
+  "name": "SH1 Memorial Ave West",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.49236,
+  "lon": 172.5496,
+  "img": "https://www.trafficnz.info/camera/683.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Russley Rd from Memorial Ave (Northbound traffic)",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-684",
+  "name": "SH1 Memorial Ave",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.49336,
+  "lon": 172.55046,
+  "img": "https://www.trafficnz.info/camera/684.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Memorial Ave towards Christchurch Airport",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-685",
+  "name": "SH1 Memorial Ave East",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.49345,
+  "lon": 172.5502,
+  "img": "https://www.trafficnz.info/camera/685.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Russley Rd from Memorial Ave",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-686",
+  "name": "SH16/20 Interchange North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.87159,
+  "lon": 174.69934,
+  "img": "https://www.trafficnz.info/camera/686.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along the Nth Wstn Mwy Causeway",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-687",
+  "name": "SH16 Patiki Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.86587,
+  "lon": 174.66624,
+  "img": "https://www.trafficnz.info/camera/687.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Nth Wstn Mwy from Patiki Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-688",
+  "name": "SH16 Causeway",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.87211,
+  "lon": 174.68974,
+  "img": "https://www.trafficnz.info/camera/688.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along the Nth Wstn Mwy Causeway",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-689",
+  "name": "SH16 Whau River",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.86056,
+  "lon": 174.6609,
+  "img": "https://www.trafficnz.info/camera/689.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nth Wstn Mwy towards Patiki Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-690",
+  "name": "SH76 Durham St South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54759,
+  "lon": 172.63357,
+  "img": "https://www.trafficnz.info/camera/690.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Brougham St from Durham St Sth",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-691",
+  "name": "SH1 Goulding Ave",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54369,
+  "lon": 172.5229,
+  "img": "https://www.trafficnz.info/camera/691.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Main South Rd from Goulding Ave",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-693",
+  "name": "Blenheim Rd / Wharenui Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.53813,
+  "lon": 172.58734,
+  "img": "https://www.trafficnz.info/camera/693.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Blenheim Rd from Wharenui Rd",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-694",
+  "name": "SH1 Halswell Junction Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54589,
+  "lon": 172.50771,
+  "img": "https://www.trafficnz.info/camera/694.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Main South Rd from Halswell Junction Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-695",
+  "name": "SH1 Pound Rd North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54887,
+  "lon": 172.49163,
+  "img": "https://www.trafficnz.info/camera/695.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Main North Rd from Pound Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-696",
+  "name": "SH1 Pound Rd South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54897,
+  "lon": 172.4913,
+  "img": "https://www.trafficnz.info/camera/696.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Main North Rd from Pound Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-697",
+  "name": "SH16 Rosebank Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.87005,
+  "lon": 174.67361,
+  "img": "https://www.trafficnz.info/camera/697.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nth Wstn Mwy from Rosebank Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-698",
+  "name": "SH76 Lincoln Rd East",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54798,
+  "lon": 172.60435,
+  "img": "https://www.trafficnz.info/camera/698.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy from Lincoln Rd",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-699",
+  "name": "SH76 Lincoln Rd West",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.54795,
+  "lon": 172.6041,
+  "img": "https://www.trafficnz.info/camera/699.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Sthn Mwy from Lincoln Rd",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-701",
+  "name": "SH1/SH73 Russley East",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.52049,
+  "lon": 172.5343,
+  "img": "https://www.trafficnz.info/camera/701.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Yaldhurst Rd from Russley Rd",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-702",
+  "name": "SH1 Clearwater Ave",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.45794,
+  "lon": 172.59677,
+  "img": "https://www.trafficnz.info/camera/702.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Johns Rd at Clearwater Ave roundabout",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-703",
+  "name": "SH1 Gardiners Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.45897,
+  "lon": 172.59013,
+  "img": "https://www.trafficnz.info/camera/703.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Johns Rd from Gardiners Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-704",
+  "name": "SH1 Wilkinsons Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.4649,
+  "lon": 172.58235,
+  "img": "https://www.trafficnz.info/camera/704.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Johns Rd from Wilkinsons Rd",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-705",
+  "name": "SH1 WBB Groynes Dr North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.44913,
+  "lon": 172.61182,
+  "img": "https://www.trafficnz.info/camera/705.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Western Belfast Bypass from Groynes Dr overpass",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-706",
+  "name": "SH1 WBB Groynes Dr South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.44923,
+  "lon": 172.61162,
+  "img": "https://www.trafficnz.info/camera/706.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Western Belfast Bypass to Groynes Dr overpass",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-709",
+  "name": "SH1 Memorial Ave North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.49252,
+  "lon": 172.55033,
+  "img": "https://www.trafficnz.info/camera/709.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along the Russley Overbridge",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-710",
+  "name": "SH1 Memorial Ave South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.49276,
+  "lon": 172.55022,
+  "img": "https://www.trafficnz.info/camera/710.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along the Russley Overbridge",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-711",
+  "name": "SH1 Syd Bradley Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.50163,
+  "lon": 172.54517,
+  "img": "https://www.trafficnz.info/camera/711.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Russley Rd from Syd Bradley Rd",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-712",
+  "name": "SH1 Harewood Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.47834,
+  "lon": 172.55643,
+  "img": "https://www.trafficnz.info/camera/712.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Russley Rd at Harewood Rd roundabout",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-713",
+  "name": "Williams St / Kaiapoi Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.3827,
+  "lon": 172.65706,
+  "img": "https://www.trafficnz.info/camera/713.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Williams St from Kaiapoi Bridge",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-714",
+  "name": "SH1 Tinwald",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.91963,
+  "lon": 171.72106,
+  "img": "https://www.trafficnz.info/camera/714.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Hinds Highway from Lagmhor Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-719",
+  "name": "SH59 Pukerua Bay",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.02875,
+  "lon": 174.89935,
+  "img": "https://www.trafficnz.info/camera/719.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "Looking north along SH59 toward Paekakariki",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-720",
+  "name": "SH59 Airlie Road",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.05761,
+  "lon": 174.87605,
+  "img": "https://www.trafficnz.info/camera/720.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "Looking north along SH59 toward Pukerua Bay",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-722",
+  "name": "SH2 Kennedy Good Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.18994,
+  "lon": 174.92993,
+  "img": "https://www.trafficnz.info/camera/722.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "Looking south along SH2 toward Belmont",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-723",
+  "name": "SH1 Redvale",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.68572,
+  "lon": 174.7012,
+  "img": "https://www.trafficnz.info/camera/723.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy in Redvale area",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-725",
+  "name": "SH8 Lindis Pass",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -44.58633,
+  "lon": 169.64631,
+  "img": "https://www.trafficnz.info/camera/725.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH8 towards Lindis Pass Summit Lookout",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-726",
+  "name": "SH75 Augustine Dr North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56244,
+  "lon": 172.57975,
+  "img": "https://www.trafficnz.info/camera/726.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "SH75",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-727",
+  "name": "SH75 Augustine Dr South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.5626,
+  "lon": 172.57951,
+  "img": "https://www.trafficnz.info/camera/727.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "SH75",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-728",
+  "name": "SH1 Ashbury North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -44.38138,
+  "lon": 171.23871,
+  "img": "https://www.trafficnz.info/camera/728.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Evans St from Newman St",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-729",
+  "name": "SH1 Ashbury South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -44.38409,
+  "lon": 171.23864,
+  "img": "https://www.trafficnz.info/camera/729.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Evans St from Grasmere St",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-730",
+  "name": "SH80 Pukaki Junction",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -44.18772,
+  "lon": 170.12462,
+  "img": "https://www.trafficnz.info/camera/730.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH80 towards SH80/SH8 Pukaki Junction",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-731",
+  "name": "SH80 Aoraki Mt Cook Hwy",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -44.18756,
+  "lon": 170.12378,
+  "img": "https://www.trafficnz.info/camera/731.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH80 from SH80/SH8 Pukaki Junction",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-733",
+  "name": "SH79 Orari East",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -44.04328,
+  "lon": 171.27146,
+  "img": "https://www.trafficnz.info/camera/733.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH79 to Route 72 Junction",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-734",
+  "name": "SH79 Orari Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -44.04381,
+  "lon": 171.27072,
+  "img": "https://www.trafficnz.info/camera/734.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Upper Orari Bridge",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-735",
+  "name": "SH8 Burkes Pass",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -44.08991,
+  "lon": 170.60173,
+  "img": "https://www.trafficnz.info/camera/735.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH8 towards Burkes Pass township",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-739",
+  "name": "SH2/SH50/SH51 Taradale Rd Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -39.5113,
+  "lon": 176.87668,
+  "img": "https://www.trafficnz.info/camera/739.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH2/SH50 across Taradale Rd roundabout",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-740",
+  "name": "SH2 Watchman Rd Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -39.47411,
+  "lon": 176.87727,
+  "img": "https://www.trafficnz.info/camera/740.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH2 from Watchman Rd roundabout",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-741",
+  "name": "SH2 Meeanee Rd Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -39.53946,
+  "lon": 176.86055,
+  "img": "https://www.trafficnz.info/camera/741.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH2 at Meeanee Rd interchange",
+   "Northbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-742",
+  "name": "SH2/SH50 Prebensen Dr Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -39.49623,
+  "lon": 176.87348,
+  "img": "https://www.trafficnz.info/camera/742.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along SH50 (towards City Centre) from Prebensen Dr roundabout",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-745",
+  "name": "SH6 Haast Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.8595,
+  "lon": 169.04476,
+  "img": "https://www.trafficnz.info/camera/745.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "Looking North-Bound from Haast Junction to Haast River Bridge",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-746",
+  "name": "SH1 Albany St South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.86684,
+  "lon": 170.51098,
+  "img": "https://www.trafficnz.info/camera/746.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Gowland St from Albany St",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-747",
+  "name": "SH1 St Andrew St",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.87245,
+  "lon": 170.50775,
+  "img": "https://www.trafficnz.info/camera/747.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Cumberland St from St Andrew St",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-748",
+  "name": "SH1 Queens Gardens",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.87832,
+  "lon": 170.50463,
+  "img": "https://www.trafficnz.info/camera/748.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Queens Gardens",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-749",
+  "name": "SH1 Albany St North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.86654,
+  "lon": 170.50947,
+  "img": "https://www.trafficnz.info/camera/749.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Great King St from Albany St",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-750",
+  "name": "SH1 Burlington St",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -45.87705,
+  "lon": 170.5046,
+  "img": "https://www.trafficnz.info/camera/750.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Queens Gardens from Burlington St",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-751",
+  "name": "Kaimai Summit",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.87017,
+  "lon": 175.93364,
+  "img": "https://www.trafficnz.info/camera/751.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "SH29 Kaimai Summit",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-752",
+  "name": "Kaimai Lookout Eastbound",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.87939,
+  "lon": 175.92736,
+  "img": "https://www.trafficnz.info/camera/752.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "SH29 Kaimai Lookout Eastbound",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-753",
+  "name": "Kaimai Lookout Westbound",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.87939,
+  "lon": 175.92736,
+  "img": "https://www.trafficnz.info/camera/753.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "SH29 Kaimai Lookout Westbound",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-754",
+  "name": "SH1 Tram Rd South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.4079,
+  "lon": 172.64519,
+  "img": "https://www.trafficnz.info/camera/754.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy from Tram Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-755",
+  "name": "SH1 Tram Rd West",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.40813,
+  "lon": 172.6452,
+  "img": "https://www.trafficnz.info/camera/755.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Tram Rd over Nthn Mwy",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-756",
+  "name": "SH76 Springs Rd East",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56159,
+  "lon": 172.52845,
+  "img": "https://www.trafficnz.info/camera/756.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East across Springs Rd roundabout",
+   "Eastbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-757",
+  "name": "SH76 Springs Rd South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56173,
+  "lon": 172.52836,
+  "img": "https://www.trafficnz.info/camera/757.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Springs Rd from Springs Rd roundabout",
+   "Southbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-758",
+  "name": "SH76 Springs Rd West",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56146,
+  "lon": 172.52838,
+  "img": "https://www.trafficnz.info/camera/758.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along Halswell Juction Rd from Springs Rd roundabout",
+   "Westbound"
+  ],
+  "offline": true
+ },
+ {
+  "id": "nzta-759",
+  "name": "SH76 Halswell Junction Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56425,
+  "lon": 172.53465,
+  "img": "https://www.trafficnz.info/camera/759.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy from Halswell Junction Rd Overbridge",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-760",
+  "name": "SH76 Springs Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56423,
+  "lon": 172.52609,
+  "img": "https://www.trafficnz.info/camera/760.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy across Springs Rd Overbridge",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-762",
+  "name": "SH1 Berketts Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.5747,
+  "lon": 172.42706,
+  "img": "https://www.trafficnz.info/camera/762.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 towards Weedons Ross Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-763",
+  "name": "SH76 Marshs Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56532,
+  "lon": 172.51897,
+  "img": "https://www.trafficnz.info/camera/763.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy towards Springs Rd Overbridge",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-764",
+  "name": "SH76 Trents Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56377,
+  "lon": 172.48139,
+  "img": "https://www.trafficnz.info/camera/764.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy towards Shands Rd Overbridge",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-765",
+  "name": "SH76 Blakes Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56242,
+  "lon": 172.49069,
+  "img": "https://www.trafficnz.info/camera/765.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy towards Shands Rd Overbridge",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-766",
+  "name": "SH76 Waterholes Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56777,
+  "lon": 172.46405,
+  "img": "https://www.trafficnz.info/camera/766.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy towards Trents Rd Overbridge",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-767",
+  "name": "SH1 Weedons Rd Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.58227,
+  "lon": 172.40929,
+  "img": "https://www.trafficnz.info/camera/767.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 from Weedons Rd Overbridge",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-768",
+  "name": "SH1/SH76 Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.56562,
+  "lon": 172.44796,
+  "img": "https://www.trafficnz.info/camera/768.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 towards SH76 interchange",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-769",
+  "name": "SH1 Okura",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.66918,
+  "lon": 174.68074,
+  "img": "https://www.trafficnz.info/camera/769.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy in Okura area",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-777",
+  "name": "SH1 Chaneys Rd Off-ramp",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.42321,
+  "lon": 172.64921,
+  "img": "https://www.trafficnz.info/camera/777.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 from Chaneys Off-ramp towards Northern Corridor Off-ramp",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-778",
+  "name": "SH74 Railway Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.43918,
+  "lon": 172.64734,
+  "img": "https://www.trafficnz.info/camera/778.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH74 towards Belfast Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-779",
+  "name": "SH74 Factory Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.4478,
+  "lon": 172.64647,
+  "img": "https://www.trafficnz.info/camera/779.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH74 towards Belfast Rd Overbridge",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-780",
+  "name": "SH74 Radcliffe Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.46792,
+  "lon": 172.63165,
+  "img": "https://www.trafficnz.info/camera/780.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH74 towards Styx River Bridge",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-781",
+  "name": "SH74 Prestons Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.47498,
+  "lon": 172.63065,
+  "img": "https://www.trafficnz.info/camera/781.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH74 towards Queen Elizabeth II Dr roundabout",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-782",
+  "name": "SH74 QEII Dr Roundabout South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.48676,
+  "lon": 172.62878,
+  "img": "https://www.trafficnz.info/camera/782.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH74 Queen Elizabeth II Dr northbound off-ramp",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-783",
+  "name": "SH74 QEII Dr Roundabout North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.48535,
+  "lon": 172.63082,
+  "img": "https://www.trafficnz.info/camera/783.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH74 Queen Elizabeth II Dr southbound off-ramp",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-787",
+  "name": "SH1 Mackays Crossing",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.97123,
+  "lon": 174.98305,
+  "img": "https://www.trafficnz.info/camera/787.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Transmission Gully Mwy from Mackays Crossing Interchange",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-789",
+  "name": "SH1 Paekakariki",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.98268,
+  "lon": 174.97074,
+  "img": "https://www.trafficnz.info/camera/789.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Transmission Gully Mwy from Paekakariki Interchange",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-790",
+  "name": "SH1 Pauatahanui South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.11331,
+  "lon": 174.91846,
+  "img": "https://www.trafficnz.info/camera/790.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Transmission Gully Mwy from SH58 Pauatahanui Interchange",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-791",
+  "name": "SH1 Pauatahanui North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.11217,
+  "lon": 174.91784,
+  "img": "https://www.trafficnz.info/camera/791.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Transmission Gully Mwy from SH58 Pauatahanui Interchange",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-792",
+  "name": "SH1 Waitangirua South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.13214,
+  "lon": 174.90121,
+  "img": "https://www.trafficnz.info/camera/792.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Transmission Gully Mwy from Waitangirua Interchange",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-793",
+  "name": "SH1 Waitangirua North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.13179,
+  "lon": 174.90002,
+  "img": "https://www.trafficnz.info/camera/793.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Transmission Gully Mwy from Waitangirua Interchange",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-794",
+  "name": "SH1 Kenepuru",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.15187,
+  "lon": 174.84489,
+  "img": "https://www.trafficnz.info/camera/794.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Transmission Gully Mwy from Kenepuru Interchange",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-795",
+  "name": "SH1 Churton Park South",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.20575,
+  "lon": 174.81845,
+  "img": "https://www.trafficnz.info/camera/795.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 from Churton Park Interchange",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-796",
+  "name": "SH1 Churton Park North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.2045,
+  "lon": 174.82136,
+  "img": "https://www.trafficnz.info/camera/796.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 from Churton Park Interchange",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-797",
+  "name": "SH1 Hill Road",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.01439,
+  "lon": 174.90709,
+  "img": "https://www.trafficnz.info/camera/797.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy towards Manukau",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-798",
+  "name": "SH1 Takanini Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.03626,
+  "lon": 174.90965,
+  "img": "https://www.trafficnz.info/camera/798.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy and Takanini On-ramp",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-799",
+  "name": "SH1 Orams Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -37.00968,
+  "lon": 174.9033,
+  "img": "https://www.trafficnz.info/camera/799.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Sthn Mwy towards Orams Rd overbridge",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-801",
+  "name": "Stokes Valley Roundabout SB",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.16086,
+  "lon": 174.98116,
+  "img": "https://www.trafficnz.info/camera/801.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Eastern Hutt Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-802",
+  "name": "Stokes Valley Roundabout EB",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.16089,
+  "lon": 174.98131,
+  "img": "https://www.trafficnz.info/camera/802.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Stokes Valley Rd",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-803",
+  "name": "SH1 Walnut Ave",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.89805,
+  "lon": 171.75639,
+  "img": "https://www.trafficnz.info/camera/803.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 from Walnut Ave",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-804",
+  "name": "SH1 Makahuri",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.82047,
+  "lon": 175.10235,
+  "img": "https://www.trafficnz.info/camera/804.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North from south of the railway overpass bridge.",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-805",
+  "name": "SH1 Gear Rd Emergency Access",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.80976,
+  "lon": 175.11629,
+  "img": "https://www.trafficnz.info/camera/805.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South adjacent to the bend of Gear Road.",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-806",
+  "name": "SH1 Jim Winiata Way",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.78968,
+  "lon": 175.13189,
+  "img": "https://www.trafficnz.info/camera/806.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South towards the School Road Overbirdge.",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-807",
+  "name": "SH1 Old Hautere Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.78129,
+  "lon": 175.13856,
+  "img": "https://www.trafficnz.info/camera/807.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North towards Otaki Offramp.",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-808",
+  "name": "SH1 Otaki Gorge Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.77493,
+  "lon": 175.14481,
+  "img": "https://www.trafficnz.info/camera/808.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South from the Otaki Gorge Road overpass bridge.",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-809",
+  "name": "SH1 Otaki Rail Station",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.76431,
+  "lon": 175.15459,
+  "img": "https://www.trafficnz.info/camera/809.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North from Otaki Rail station.",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-810",
+  "name": "SH1 Rahui Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.76149,
+  "lon": 175.15986,
+  "img": "https://www.trafficnz.info/camera/810.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South from Rahui Road overpass bridge .",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-811",
+  "name": "SH1 County Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.75829,
+  "lon": 175.16166,
+  "img": "https://www.trafficnz.info/camera/811.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North from County Road.",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-812",
+  "name": "Otaki Main Highway",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.75959,
+  "lon": 175.15858,
+  "img": "https://www.trafficnz.info/camera/812.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "Looking south, north of the Mill Road/Main Highway roundabout.",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-813",
+  "name": "SH1 Waitohu Stream",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.74893,
+  "lon": 175.16644,
+  "img": "https://www.trafficnz.info/camera/813.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "Looking north, north Waitohu Stream bridge.",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-814",
+  "name": "SH1 Lawlors Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -40.74301,
+  "lon": 175.17171,
+  "img": "https://www.trafficnz.info/camera/814.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "Looking south, south of Lawlors Road.",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-815",
+  "name": "SH1/SH18 Interchange",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.75036,
+  "lon": 174.72252,
+  "img": "https://www.trafficnz.info/camera/815.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along SH18 towards Paul Matthews Rd",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-816",
+  "name": "SH73 West Melton West",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.52397,
+  "lon": 172.3699,
+  "img": "https://www.trafficnz.info/camera/816.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West along West Coast Rd at Weedons Ross Junction",
+   "Westbound"
+  ]
+ },
+ {
+  "id": "nzta-817",
+  "name": "SH73 West Melton East",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.52407,
+  "lon": 172.36978,
+  "img": "https://www.trafficnz.info/camera/817.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along West Coast Rd at Weedons Ross Junction",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-818",
+  "name": "SH1 McClymonts Rd Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.72425,
+  "lon": 174.71394,
+  "img": "https://www.trafficnz.info/camera/818.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Nthn Mwy from McClymonts Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-819",
+  "name": "SH1 Tirohanga Whanui Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.72862,
+  "lon": 174.7143,
+  "img": "https://www.trafficnz.info/camera/819.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Nthn Mwy towards Tirohanga Whanui Bridge",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-820",
+  "name": "SH1 Rosedale",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.74338,
+  "lon": 174.7204,
+  "img": "https://www.trafficnz.info/camera/820.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy in Rosedale area",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-821",
+  "name": "SH1 Constellation Dr",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.75056,
+  "lon": 174.72625,
+  "img": "https://www.trafficnz.info/camera/821.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy from Constellation Dr",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-822",
+  "name": "SH1 Sunset Rd Overbridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.75391,
+  "lon": 174.72835,
+  "img": "https://www.trafficnz.info/camera/822.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Nthn Mwy from Sunset Rd",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-823",
+  "name": "SH18 Unsworth Heights",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.75377,
+  "lon": 174.70977,
+  "img": "https://www.trafficnz.info/camera/823.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Upper Hbr Mwy from Unsworth Heights",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-824",
+  "name": "SH1 Puhoi Viaduct",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.51967,
+  "lon": 174.67121,
+  "img": "https://www.trafficnz.info/camera/824.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 towards Puhoi Viaduct",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-825",
+  "name": "SH1 Johnstones Hill Tunnels",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.53039,
+  "lon": 174.6769,
+  "img": "https://www.trafficnz.info/camera/825.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along SH1 towards Tunnels",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-826",
+  "name": "SH1 Puhoi On-ramp",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.5187,
+  "lon": 174.671,
+  "img": "https://www.trafficnz.info/camera/826.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South along Puhoi on-ramp to SH1",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-827",
+  "name": "SH1 Pukerito Roundabout",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -36.38935,
+  "lon": 174.64173,
+  "img": "https://www.trafficnz.info/camera/827.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 towards Pukerito Rbt",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-828",
+  "name": "SH1 Clifton Terrace",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -41.28337,
+  "lon": 174.77378,
+  "img": "https://www.trafficnz.info/camera/828.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "South view from north of Terrace Tunnel SH1",
+   "Southbound"
+  ]
+ },
+ {
+  "id": "nzta-831",
+  "name": "SH1 Tinwald North",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.91951,
+  "lon": 171.72122,
+  "img": "https://www.trafficnz.info/camera/831.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Hinds Highway from Lagmhor Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-834",
+  "name": "SH76 Aidanfield Dr",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.55946,
+  "lon": 172.56496,
+  "img": "https://www.trafficnz.info/camera/834.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "East along Sthn Mwy from Aidanfield Dr Overbridge",
+   "Eastbound"
+  ]
+ },
+ {
+  "id": "nzta-838",
+  "name": "SH1 CNM at Kaiapoi Bridge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.37842,
+  "lon": 172.64506,
+  "img": "https://www.trafficnz.info/camera/838.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along Northern Motorway looking over Kaiapoi Bridge",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-839",
+  "name": "SH1 at Sandhill Rd",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.33923,
+  "lon": 172.66687,
+  "img": "https://www.trafficnz.info/camera/839.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "North along SH1 from Sandhill Rd",
+   "Northbound"
+  ]
+ },
+ {
+  "id": "nzta-840",
+  "name": "SH77 Rakaia Gorge",
+  "kind": "traffic",
+  "type": "image",
+  "lat": -43.5182,
+  "lon": 171.65935,
+  "img": "https://www.trafficnz.info/camera/840.jpg",
+  "page": "https://www.journeys.nzta.govt.nz/traffic-cameras",
+  "source": "NZTA",
+  "refresh": 60,
+  "tags": [
+   "West across both Rakaia Gorge Bridges",
+   "Westbound"
+  ],
+  "offline": true
+ }
+]
